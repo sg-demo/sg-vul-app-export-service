@@ -1,0 +1,12 @@
+# sg-vul-app-export-service
+
+Export service: a service in the fictional sg-vul-app platform (Sourcegraph demo data).
+
+- Owner: `team-fulfillment`
+- Version: 1.8.0
+
+## Build
+
+```
+docker build -t export-service .
+```
