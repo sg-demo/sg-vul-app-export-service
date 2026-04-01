@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Service: export-service
 # Owner: team-fulfillment
-FROM amazoncorretto:17.0.9-alpine3.18 AS build
+FROM amazoncorretto:17.0.11-alpine3.19 AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
