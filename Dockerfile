@@ -5,7 +5,7 @@ FROM amazoncorretto:17.0.11-alpine3.19 AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
-FROM amazoncorretto:17.0.9-alpine3.18
+FROM amazoncorretto:17.0.11-alpine3.19
 WORKDIR /opt/app
 COPY --from=build /src/target/export-service.jar /opt/app/export-service.jar
 USER 10001
