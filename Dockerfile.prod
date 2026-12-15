@@ -5,7 +5,7 @@ FROM eclipse-temurin:17.0.13_11-jdk-noble AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
-FROM eclipse-temurin:17-jre
+FROM eclipse-temurin:17.0.21.1_2-jre
 WORKDIR /opt/app
 COPY --from=build /src/target/export-service.jar /opt/app/export-service.jar
 USER 10001
